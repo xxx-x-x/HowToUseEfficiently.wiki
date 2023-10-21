@@ -1,5 +1,3 @@
-# HowToUseGit
-
 ### 本地开始
 
 1.  建立本地仓库：git init
