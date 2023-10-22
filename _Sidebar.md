@@ -1,1 +1,1 @@
-![test](image/1.jpg)
+![test](Image/1.jpg)
