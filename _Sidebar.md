@@ -1,1 +1,1 @@
-[如何高效的使用云存储](https://github.com/xxx-x-x/HowToUseMyDevice/wiki/%E5%A6%82%E4%BD%95%E9%AB%98%E6%95%88%E4%BD%BF%E7%94%A8%E4%BA%91%E5%AD%98%E5%82%A8)
+![test](image/1.jpg)
